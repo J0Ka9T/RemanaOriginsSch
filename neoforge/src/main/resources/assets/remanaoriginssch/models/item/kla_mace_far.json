@@ -1,0 +1,322 @@
+{
+ "loader": "neoforge:separate_transforms",
+ "gui_light": "front",
+ "textures": {
+  "particle": "remanaoriginssch:item/kla_mace_icon"
+ },
+ "base": {
+  "loader": "neoforge:obj",
+  "model": "remanaoriginssch:models/item/kla_mace_far.obj",
+  "textures": {
+   "particle": "remanaoriginssch:item/kla_mace",
+   "tex": "remanaoriginssch:item/kla_mace"
+  },
+  "flip_v": true,
+  "automatic_culling": false,
+  "emissive_ambient": true,
+  "shade_quads": true,
+  "display": {
+   "thirdperson_righthand": {
+    "rotation": [
+     -10.0,
+     -90.0,
+     0.0
+    ],
+    "translation": [
+     -0.0,
+     4.41,
+     0.43
+    ],
+    "scale": [
+     0.58,
+     0.58,
+     0.58
+    ]
+   },
+   "firstperson_righthand": {
+    "rotation": [
+     20.0,
+     -90.0,
+     0.0
+    ],
+    "translation": [
+     1.13,
+     2.55,
+     0.89
+    ],
+    "scale": [
+     0.35,
+     0.35,
+     0.35
+    ]
+   },
+   "thirdperson_lefthand": {
+    "rotation": [
+     -10.0,
+     90.0,
+     -0.0
+    ],
+    "translation": [
+     -0.0,
+     4.41,
+     0.43
+    ],
+    "scale": [
+     0.58,
+     0.58,
+     0.58
+    ]
+   },
+   "firstperson_lefthand": {
+    "rotation": [
+     20.0,
+     90.0,
+     -0.0
+    ],
+    "translation": [
+     1.13,
+     2.55,
+     0.89
+    ],
+    "scale": [
+     0.35,
+     0.35,
+     0.35
+    ]
+   },
+   "gui": {
+    "rotation": [
+     -0.0,
+     0.0,
+     -45.0
+    ],
+    "translation": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "scale": [
+     0.409,
+     0.409,
+     0.409
+    ]
+   },
+   "ground": {
+    "rotation": [
+     -0.0,
+     0.0,
+     -45.0
+    ],
+    "translation": [
+     0.0,
+     2.0,
+     0.0
+    ],
+    "scale": [
+     0.211,
+     0.211,
+     0.211
+    ]
+   },
+   "fixed": {
+    "rotation": [
+     -180.0,
+     0.0,
+     135.0
+    ],
+    "translation": [
+     -0.0,
+     -0.0,
+     0.0
+    ],
+    "scale": [
+     0.369,
+     0.369,
+     0.369
+    ]
+   }
+  }
+ },
+ "perspectives": {
+  "gui": {
+   "textures": {
+    "icon": "remanaoriginssch:item/kla_mace_icon",
+    "particle": "remanaoriginssch:item/kla_mace_icon"
+   },
+   "elements": [
+    {
+     "from": [
+      0,
+      0,
+      8
+     ],
+     "to": [
+      16,
+      16,
+      8
+     ],
+     "shade": false,
+     "faces": {
+      "south": {
+       "uv": [
+        0,
+        0,
+        16,
+        16
+       ],
+       "texture": "#icon"
+      },
+      "north": {
+       "uv": [
+        16,
+        0,
+        0,
+        16
+       ],
+       "texture": "#icon"
+      }
+     }
+    }
+   ],
+   "display": {
+    "gui": {
+     "rotation": [
+      0,
+      0,
+      0
+     ],
+     "translation": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   }
+  },
+  "ground": {
+   "textures": {
+    "icon": "remanaoriginssch:item/kla_mace_icon",
+    "particle": "remanaoriginssch:item/kla_mace_icon"
+   },
+   "elements": [
+    {
+     "from": [
+      0,
+      0,
+      8
+     ],
+     "to": [
+      16,
+      16,
+      8
+     ],
+     "shade": false,
+     "faces": {
+      "south": {
+       "uv": [
+        0,
+        0,
+        16,
+        16
+       ],
+       "texture": "#icon"
+      },
+      "north": {
+       "uv": [
+        16,
+        0,
+        0,
+        16
+       ],
+       "texture": "#icon"
+      }
+     }
+    }
+   ],
+   "display": {
+    "ground": {
+     "rotation": [
+      0,
+      0,
+      0
+     ],
+     "translation": [
+      0,
+      2,
+      0
+     ],
+     "scale": [
+      0.5,
+      0.5,
+      0.5
+     ]
+    }
+   }
+  },
+  "fixed": {
+   "textures": {
+    "icon": "remanaoriginssch:item/kla_mace_icon",
+    "particle": "remanaoriginssch:item/kla_mace_icon"
+   },
+   "elements": [
+    {
+     "from": [
+      0,
+      0,
+      8
+     ],
+     "to": [
+      16,
+      16,
+      8
+     ],
+     "shade": false,
+     "faces": {
+      "south": {
+       "uv": [
+        0,
+        0,
+        16,
+        16
+       ],
+       "texture": "#icon"
+      },
+      "north": {
+       "uv": [
+        16,
+        0,
+        0,
+        16
+       ],
+       "texture": "#icon"
+      }
+     }
+    }
+   ],
+   "display": {
+    "fixed": {
+     "rotation": [
+      0,
+      180,
+      0
+     ],
+     "translation": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   }
+  }
+ }
+}

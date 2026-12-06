@@ -1,0 +1,12 @@
+{
+  "type": "remanaoriginssch:iron_skill",
+  "skill": "fan_lullaby",
+  "cooldown": 600,
+  "key": {
+    "key": "key.remanaoriginssch.skill1"
+  },
+  "hud_render": {
+    "sprite_location": "origins:textures/gui/resource_bar.png",
+    "bar_index": 3
+  }
+}

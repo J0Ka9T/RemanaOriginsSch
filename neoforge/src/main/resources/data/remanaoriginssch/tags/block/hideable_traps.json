@@ -1,0 +1,7 @@
+{
+  "values": [
+    "minecraft:tnt", "minecraft:tripwire", "minecraft:tripwire_hook", "#minecraft:pressure_plates",
+    "minecraft:dispenser", "minecraft:observer", "minecraft:sculk_sensor", "minecraft:calibrated_sculk_sensor",
+    "minecraft:sculk_shrieker", "minecraft:powder_snow", "minecraft:cobweb", "minecraft:magma_block"
+  ]
+}

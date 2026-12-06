@@ -1,0 +1,16 @@
+{
+  "powers": [
+    "remanaoriginssch:an_bear",
+    "remanaoriginssch:an_blessing",
+    "remanaoriginssch:an_stomp",
+    "remanaoriginssch:an_dam",
+    "remanaoriginssch:an_tectonic",
+    "remanaoriginssch:an_form",
+    "remanaoriginssch:an_mana"
+  ],
+  "icon": {
+    "id": "minecraft:cod"
+  },
+  "order": 13,
+  "impact": 3
+}

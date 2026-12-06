@@ -1,0 +1,45 @@
+modLoader = "javafml"
+loaderVersion = "[2,)"
+#issueTrackerURL = ""
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "remanaoriginssch"
+version = "${version}"
+displayName = "RemanaOriginsSch"
+authors = "SchwarzX2"
+description = '''
+
+'''
+#logoFile = ""
+
+[[dependencies.remanaoriginssch]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.remanaoriginssch]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.remanaoriginssch]]
+modId = "architectury"
+type = "required"
+versionRange = "[13.0.11,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[mixins]]
+config = "remanaoriginssch.mixins.json"
+
+[[dependencies.remanaoriginssch]]
+modId = "origins"
+type = "required"
+versionRange = "[0.4-beta.2,)"
+ordering = "AFTER"
+side = "BOTH"

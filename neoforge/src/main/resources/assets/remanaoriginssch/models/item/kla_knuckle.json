@@ -1,0 +1,271 @@
+{
+ "loader": "neoforge:separate_transforms",
+ "gui_light": "front",
+ "textures": {
+  "particle": "remanaoriginssch:item/kla_knuckle_icon"
+ },
+ "base": {
+  "loader": "neoforge:obj",
+  "model": "remanaoriginssch:models/item/kla_knuckle.obj",
+  "textures": {
+   "particle": "remanaoriginssch:item/kla_knuckle",
+   "tex": "remanaoriginssch:item/kla_knuckle"
+  },
+  "flip_v": true,
+  "automatic_culling": false,
+  "emissive_ambient": true,
+  "shade_quads": true,
+  "display": {
+   "thirdperson_righthand": {
+    "rotation": [
+     -100.0,
+     -90.0,
+     0.0
+    ],
+    "translation": [
+     -0.0,
+     -1.25,
+     -0.88
+    ],
+    "scale": [
+     0.34,
+     0.34,
+     0.34
+    ]
+   },
+   "thirdperson_lefthand": {
+    "rotation": [
+     -100.0,
+     90.0,
+     -0.0
+    ],
+    "translation": [
+     -0.0,
+     -1.25,
+     -0.88
+    ],
+    "scale": [
+     0.34,
+     0.34,
+     0.34
+    ]
+   },
+   "firstperson_righthand": {
+    "rotation": [
+     -70.0,
+     -90.0,
+     0.0
+    ],
+    "translation": [
+     1.13,
+     0.18,
+     -2.13
+    ],
+    "scale": [
+     0.3,
+     0.3,
+     0.3
+    ]
+   },
+   "firstperson_lefthand": {
+    "rotation": [
+     -70.0,
+     90.0,
+     -0.0
+    ],
+    "translation": [
+     1.13,
+     0.18,
+     -2.13
+    ],
+    "scale": [
+     0.3,
+     0.3,
+     0.3
+    ]
+   }
+  }
+ },
+ "perspectives": {
+  "gui": {
+   "textures": {
+    "icon": "remanaoriginssch:item/kla_knuckle_icon",
+    "particle": "remanaoriginssch:item/kla_knuckle_icon"
+   },
+   "elements": [
+    {
+     "from": [
+      0,
+      0,
+      8
+     ],
+     "to": [
+      16,
+      16,
+      8
+     ],
+     "shade": false,
+     "faces": {
+      "south": {
+       "uv": [
+        0,
+        0,
+        16,
+        16
+       ],
+       "texture": "#icon"
+      },
+      "north": {
+       "uv": [
+        16,
+        0,
+        0,
+        16
+       ],
+       "texture": "#icon"
+      }
+     }
+    }
+   ],
+   "display": {
+    "gui": {
+     "rotation": [
+      0,
+      0,
+      0
+     ],
+     "translation": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   }
+  },
+  "ground": {
+   "textures": {
+    "icon": "remanaoriginssch:item/kla_knuckle_icon",
+    "particle": "remanaoriginssch:item/kla_knuckle_icon"
+   },
+   "elements": [
+    {
+     "from": [
+      0,
+      0,
+      8
+     ],
+     "to": [
+      16,
+      16,
+      8
+     ],
+     "shade": false,
+     "faces": {
+      "south": {
+       "uv": [
+        0,
+        0,
+        16,
+        16
+       ],
+       "texture": "#icon"
+      },
+      "north": {
+       "uv": [
+        16,
+        0,
+        0,
+        16
+       ],
+       "texture": "#icon"
+      }
+     }
+    }
+   ],
+   "display": {
+    "ground": {
+     "rotation": [
+      0,
+      0,
+      0
+     ],
+     "translation": [
+      0,
+      2,
+      0
+     ],
+     "scale": [
+      0.5,
+      0.5,
+      0.5
+     ]
+    }
+   }
+  },
+  "fixed": {
+   "textures": {
+    "icon": "remanaoriginssch:item/kla_knuckle_icon",
+    "particle": "remanaoriginssch:item/kla_knuckle_icon"
+   },
+   "elements": [
+    {
+     "from": [
+      0,
+      0,
+      8
+     ],
+     "to": [
+      16,
+      16,
+      8
+     ],
+     "shade": false,
+     "faces": {
+      "south": {
+       "uv": [
+        0,
+        0,
+        16,
+        16
+       ],
+       "texture": "#icon"
+      },
+      "north": {
+       "uv": [
+        16,
+        0,
+        0,
+        16
+       ],
+       "texture": "#icon"
+      }
+     }
+    }
+   ],
+   "display": {
+    "fixed": {
+     "rotation": [
+      0,
+      180,
+      0
+     ],
+     "translation": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   }
+  }
+ }
+}

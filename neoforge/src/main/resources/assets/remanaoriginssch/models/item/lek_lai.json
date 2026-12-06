@@ -1,0 +1,23 @@
+{
+  "parent": "remanaoriginssch:item/kla_knuckle",
+  "overrides": [
+    {
+      "predicate": {
+        "remanaoriginssch:form": 1
+      },
+      "model": "remanaoriginssch:item/kla_sword"
+    },
+    {
+      "predicate": {
+        "remanaoriginssch:form": 2
+      },
+      "model": "remanaoriginssch:item/kla_scythe"
+    },
+    {
+      "predicate": {
+        "remanaoriginssch:form": 3
+      },
+      "model": "remanaoriginssch:item/kla_mace"
+    }
+  ]
+}

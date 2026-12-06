@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "net.schwarz.remanaoriginssch.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "client": [
+    "CameraMixin",
+    "PlayerModelMixin"
+  ],
+  "mixins": [
+    "PlayerPhaseMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

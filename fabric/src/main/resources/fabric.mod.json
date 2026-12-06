@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "remanaoriginssch",
+  "version": "${version}",
+  "name": "RemanaOriginsSch",
+  "description": "",
+  "authors": [
+    "SchwarzX2"
+  ],
+  "contact": {
+    "homepage": ""
+  },
+  "license": "All-Rights-Reserved",
+  "icon": "assets/remanaoriginssch/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.schwarz.remanaoriginssch.fabric.RemanaoriginsschFabric"
+    ],
+    "client": [
+      "net.schwarz.remanaoriginssch.fabric.client.RemanaoriginsschFabricClient"
+    ]
+  },
+  "mixins": [
+    "remanaoriginssch.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "architectury": ">=13.0.11",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}

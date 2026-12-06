@@ -1,0 +1,15 @@
+{
+  "powers": [
+    "remanaoriginssch:gj_panchayatana",
+    "remanaoriginssch:gj_ekadanta",
+    "remanaoriginssch:gj_ankusha",
+    "remanaoriginssch:gj_mahapad",
+    "remanaoriginssch:gj_dvara",
+    "remanaoriginssch:gj_prathama"
+  ],
+  "icon": {
+    "id": "minecraft:mace"
+  },
+  "order": 15,
+  "impact": 3
+}

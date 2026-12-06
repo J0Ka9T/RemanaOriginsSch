@@ -1,0 +1,18 @@
+newmtl kla_solid
+Ka 0 0 0
+Kd 1 1 1
+d 1
+map_Kd #tex
+
+newmtl kla_glow
+Ka 1 1 1
+Kd 1 1 1
+d 1
+map_Kd #tex
+
+newmtl kla_cloth
+Ka 0 0 0
+Kd 1 1 1
+d 1
+map_Kd #tex
+

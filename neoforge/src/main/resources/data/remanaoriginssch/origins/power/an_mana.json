@@ -1,0 +1,12 @@
+{
+  "type": "origins:resource",
+  "hidden": true,
+  "min": 0,
+  "max": 200,
+  "start_value": 100,
+  "hud_render": {
+    "sprite_location": "origins:textures/gui/resource_bar.png",
+    "bar_index": 1,
+    "should_render_inactive": true
+  }
+}

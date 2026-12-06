@@ -1,0 +1,14 @@
+{
+  "values": [
+    "minecraft:iron_block", "minecraft:iron_ore", "minecraft:deepslate_iron_ore", "minecraft:raw_iron_block",
+    "minecraft:gold_block", "minecraft:gold_ore", "minecraft:deepslate_gold_ore", "minecraft:raw_gold_block",
+    "minecraft:nether_gold_ore", "minecraft:copper_block", "minecraft:copper_ore", "minecraft:deepslate_copper_ore",
+    "minecraft:raw_copper_block", "minecraft:netherite_block", "minecraft:ancient_debris",
+    "minecraft:iron_bars", "minecraft:iron_door", "minecraft:iron_trapdoor", "minecraft:chain",
+    "minecraft:rail", "minecraft:powered_rail", "minecraft:detector_rail", "minecraft:activator_rail",
+    "minecraft:anvil", "minecraft:chipped_anvil", "minecraft:damaged_anvil",
+    "minecraft:cauldron", "minecraft:hopper", "minecraft:lantern", "minecraft:soul_lantern",
+    "minecraft:blast_furnace", "minecraft:smithing_table", "minecraft:grindstone", "minecraft:bell",
+    "minecraft:heavy_weighted_pressure_plate", "minecraft:light_weighted_pressure_plate"
+  ]
+}

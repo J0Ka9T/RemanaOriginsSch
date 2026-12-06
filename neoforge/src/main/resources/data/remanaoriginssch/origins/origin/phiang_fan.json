@@ -1,0 +1,17 @@
+{
+  "powers": [
+    "remanaoriginssch:fan_leap",
+    "remanaoriginssch:fan_echo",
+    "remanaoriginssch:fan_lullaby",
+    "remanaoriginssch:fan_feather",
+    "remanaoriginssch:fan_shriek",
+    "remanaoriginssch:fan_karavek",
+    "remanaoriginssch:fan_mana",
+    "remanaoriginssch:fan_stamina"
+  ],
+  "icon": {
+    "id": "minecraft:feather"
+  },
+  "order": 16,
+  "impact": 3
+}

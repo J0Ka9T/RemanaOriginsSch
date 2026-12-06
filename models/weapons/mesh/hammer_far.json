@@ -1,0 +1,134 @@
+{
+ "loader": "neoforge:obj",
+ "model": "remanaoriginssch:models/item/hammer_far.obj",
+ "textures": {
+  "particle": "remanaoriginssch:item/hammer_far",
+  "tex": "remanaoriginssch:item/hammer_far"
+ },
+ "flip_v": true,
+ "automatic_culling": false,
+ "emissive_ambient": true,
+ "shade_quads": true,
+ "gui_light": "side",
+ "display": {
+  "thirdperson_righthand": {
+   "rotation": [
+    -10.0,
+    -90.0,
+    0.0
+   ],
+   "translation": [
+    0.0,
+    0.17,
+    1.18
+   ],
+   "scale": [
+    0.46,
+    0.46,
+    0.46
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    20.0,
+    -90.0,
+    0.0
+   ],
+   "translation": [
+    1.13,
+    0.19,
+    0.03
+   ],
+   "scale": [
+    0.32,
+    0.32,
+    0.32
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    -10.0,
+    90.0,
+    -0.0
+   ],
+   "translation": [
+    0.0,
+    0.17,
+    1.18
+   ],
+   "scale": [
+    0.46,
+    0.46,
+    0.46
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    20.0,
+    90.0,
+    -0.0
+   ],
+   "translation": [
+    1.13,
+    0.19,
+    0.03
+   ],
+   "scale": [
+    0.32,
+    0.32,
+    0.32
+   ]
+  },
+  "gui": {
+   "rotation": [
+    -0.0,
+    0.0,
+    -45.0
+   ],
+   "translation": [
+    -3.0,
+    -0.5,
+    -0.03
+   ],
+   "scale": [
+    0.333,
+    0.333,
+    0.333
+   ]
+  },
+  "ground": {
+   "rotation": [
+    -0.0,
+    0.0,
+    -45.0
+   ],
+   "translation": [
+    -1.55,
+    1.74,
+    -0.01
+   ],
+   "scale": [
+    0.172,
+    0.172,
+    0.172
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    -180.0,
+    0.0,
+    135.0
+   ],
+   "translation": [
+    2.71,
+    -0.45,
+    0.02
+   ],
+   "scale": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  }
+ }
+}

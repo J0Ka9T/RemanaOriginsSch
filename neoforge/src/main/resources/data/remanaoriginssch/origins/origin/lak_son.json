@@ -1,0 +1,17 @@
+{
+  "powers": [
+    "remanaoriginssch:ls_erase",
+    "remanaoriginssch:ls_rift",
+    "remanaoriginssch:ls_domain",
+    "remanaoriginssch:ls_disarm",
+    "remanaoriginssch:ls_weightless",
+    "remanaoriginssch:ls_conceal",
+    "remanaoriginssch:ls_veil",
+    "remanaoriginssch:ls_mana"
+  ],
+  "icon": {
+    "id": "minecraft:echo_shard"
+  },
+  "order": 12,
+  "impact": 3
+}

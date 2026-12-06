@@ -1,0 +1,18 @@
+{
+  "powers": [
+    "remanaoriginssch:kla_arsenal",
+    "remanaoriginssch:kla_shift",
+    "remanaoriginssch:kla_mass",
+    "remanaoriginssch:kla_combo",
+    "remanaoriginssch:kla_counter",
+    "remanaoriginssch:kla_smash",
+    "remanaoriginssch:kla_iron_body",
+    "remanaoriginssch:kla_final_move",
+    "remanaoriginssch:kla_mana"
+  ],
+  "icon": {
+    "id": "minecraft:iron_ingot"
+  },
+  "order": 11,
+  "impact": 3
+}

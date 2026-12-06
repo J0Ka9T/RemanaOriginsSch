@@ -1,0 +1,12 @@
+{
+  "type": "remanaoriginssch:iron_skill",
+  "skill": "fan_karavek",
+  "cooldown": 3600,
+  "key": {
+    "key": "key.remanaoriginssch.ultimate"
+  },
+  "hud_render": {
+    "sprite_location": "origins:textures/gui/resource_bar.png",
+    "bar_index": 2
+  }
+}

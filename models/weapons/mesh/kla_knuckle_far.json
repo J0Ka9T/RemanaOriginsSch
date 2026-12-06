@@ -1,0 +1,83 @@
+{
+ "loader": "neoforge:obj",
+ "model": "remanaoriginssch:models/item/kla_knuckle_far.obj",
+ "textures": {
+  "particle": "remanaoriginssch:item/kla_knuckle_far",
+  "tex": "remanaoriginssch:item/kla_knuckle_far"
+ },
+ "flip_v": true,
+ "automatic_culling": false,
+ "emissive_ambient": true,
+ "shade_quads": true,
+ "gui_light": "side",
+ "display": {
+  "thirdperson_righthand": {
+   "rotation": [
+    -100.0,
+    -90.0,
+    0.0
+   ],
+   "translation": [
+    -0.0,
+    -1.25,
+    -0.88
+   ],
+   "scale": [
+    0.34,
+    0.34,
+    0.34
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    -100.0,
+    90.0,
+    -0.0
+   ],
+   "translation": [
+    -0.0,
+    -1.25,
+    -0.88
+   ],
+   "scale": [
+    0.34,
+    0.34,
+    0.34
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    -70.0,
+    -90.0,
+    0.0
+   ],
+   "translation": [
+    1.13,
+    0.18,
+    -2.13
+   ],
+   "scale": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    -70.0,
+    90.0,
+    -0.0
+   ],
+   "translation": [
+    1.13,
+    0.18,
+    -2.13
+   ],
+   "scale": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  }
+ }
+}
